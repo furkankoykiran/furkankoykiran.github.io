@@ -23,6 +23,9 @@
           {{- range site.Menus.footer }}
             <li><a href="{{ .URL }}">{{ .Name }}</a></li>
           {{- end }}
+          {{- with site.GetPage "/gorsel-haklari" }}
+          <li><a href="{{ .RelPermalink }}">{{ cond (eq site.Language.Lang "tr") "Görsel hakları" "Image rights" }}</a></li>
+          {{- end }}
           {{- with site.GetPage "/gizlilik" }}
           <li><a href="{{ .RelPermalink }}#{{ cond (eq site.Language.Lang "tr") "cerezler" "cookies" }}" data-fk-consent-open>{{ i18n "fk.cookie_prefs" }}</a></li>
           {{- end }}
