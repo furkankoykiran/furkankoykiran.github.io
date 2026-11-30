@@ -1346,41 +1346,6 @@
       }
     },
     {
-      "slug": "kodla-gel",
-      "name": "Kodla-Gel",
-      "repo": "furkankoykiran/Kodla-Gel",
-      "url": "https://github.com/furkankoykiran/Kodla-Gel",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
-      "tags": [
-        "Python"
-      ],
-      "topics": [
-        "python",
-        "simulation",
-        "plinko",
-        "university-project",
-        "beginner-project",
-        "turkish"
-      ],
-      "category": "early",
-      "featured": false,
-      "featured_rank": 99,
-      "early": true,
-      "license": "",
-      "created": "2023-10-11",
-      "pushed": "2023-10-12",
-      "tr": {
-        "summary": "Kodla-Gel etkinliği ödevleri; şimdilik Python ile Plinko simülasyonu.",
-        "description": "Manisa Celal Bayar Üniversitesi Bilgisayar Programcılığı 'Kodla-Gel' etkinliği ödevlerini barındıran depo; şu an yalnızca Plinko oyununu simüle eden bir Python programı içerir."
-      },
-      "en": {
-        "summary": "Exercises from the Kodla-Gel coding event; currently a Plinko simulation in Python.",
-        "description": "Assignments from the 'Kodla-Gel' coding event at Manisa Celal Bayar University; currently a Python simulation of the Plinko game."
-      }
-    },
-    {
       "slug": "roblox-2010-collector",
       "name": "Roblox-2010-Collector",
       "repo": "furkankoykiran/Roblox-2010-Collector",

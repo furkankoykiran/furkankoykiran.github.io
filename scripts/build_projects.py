@@ -126,7 +126,6 @@ EARLY = {
     "Orekas",
     "SiparisUretimPlanlama",
     "CBU-Rent-A-Car",
-    "Kodla-Gel",
     "Flash-Loan-Arbitrage",
     "speedapi_lib",
     "XRLabLLM",
