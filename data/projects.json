@@ -1265,43 +1265,6 @@
       }
     },
     {
-      "slug": "siparisuretimplanlama",
-      "name": "SiparisUretimPlanlama",
-      "repo": "furkankoykiran/SiparisUretimPlanlama",
-      "url": "https://github.com/furkankoykiran/SiparisUretimPlanlama",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
-      "tags": [
-        "Python"
-      ],
-      "topics": [
-        "python",
-        "sqlite",
-        "oop",
-        "object-oriented-programming",
-        "cli",
-        "university-project",
-        "order-management",
-        "turkish"
-      ],
-      "category": "early",
-      "featured": false,
-      "featured_rank": 99,
-      "early": true,
-      "license": "",
-      "created": "2024-10-31",
-      "pushed": "2025-01-02",
-      "tr": {
-        "summary": "Nesne tabanlı programlama dersi projesi: Python ve SQLite ile ürün, çalışan ve sipariş yönetimi.",
-        "description": "Manisa Celal Bayar Üniversitesi Nesne Tabanlı Programlama dersi için Python ve SQLite ile geliştirilmiş, komut satırından çalışan şirket yönetim sistemidir. Ürün, çalışan ve sipariş yönetimi ile grafikli raporlama içerir."
-      },
-      "en": {
-        "summary": "An OOP course project: product, employee and order management in Python and SQLite.",
-        "description": "University object-oriented programming project (Manisa Celal Bayar University): command-line company management system in Python with SQLite, covering products, employees and orders with charted reports."
-      }
-    },
-    {
       "slug": "flash-loan-arbitrage",
       "name": "Flash-Loan-Arbitrage",
       "repo": "furkankoykiran/Flash-Loan-Arbitrage",
@@ -1450,42 +1413,6 @@
       "en": {
         "summary": "A small bot that relays messages anonymously to a Telegram group.",
         "description": "Small python-telegram-bot project that forwards messages it receives to a fixed Telegram group and confirms delivery to the sender, enabling anonymous messages. Early project."
-      }
-    },
-    {
-      "slug": "cbu-rent-a-car",
-      "name": "CBU-Rent-A-Car",
-      "repo": "furkankoykiran/CBU-Rent-A-Car",
-      "url": "https://github.com/furkankoykiran/CBU-Rent-A-Car",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
-      "tags": [
-        "Python"
-      ],
-      "topics": [
-        "python",
-        "oop",
-        "object-oriented-programming",
-        "console-app",
-        "university-project",
-        "car-rental",
-        "turkish"
-      ],
-      "category": "early",
-      "featured": false,
-      "featured_rank": 99,
-      "early": true,
-      "license": "",
-      "created": "2024-05-27",
-      "pushed": "2024-05-27",
-      "tr": {
-        "summary": "Nesne tabanlı programlama dersi için konsol tabanlı araç kiralama uygulaması.",
-        "description": "Celal Bayar Üniversitesi Nesne Tabanlı Programlama dersi için geliştirilmiş, araç ve müşteri sınıflarıyla çalışan konsol tabanlı Python araç kiralama uygulaması."
-      },
-      "en": {
-        "summary": "A console car rental app written for an OOP course.",
-        "description": "University object-oriented programming project (Manisa Celal Bayar University): console car rental application in Python with vehicle and customer classes."
       }
     }
   ]
