@@ -124,8 +124,6 @@ EARLY = {
     "Roblox-2010-Collector",
     "Legit-Wallet-Stealer",
     "Orekas",
-    "SiparisUretimPlanlama",
-    "CBU-Rent-A-Car",
     "Flash-Loan-Arbitrage",
     "speedapi_lib",
     "XRLabLLM",
