@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import logging
 import os
+import re
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -41,6 +42,9 @@ log = logging.getLogger("contributions")
 DEFAULT_OUTPUT = DATA_DIR / "contributions.json"
 DEFAULT_HIGHLIGHT_MIN_STARS = 50
 DEFAULT_LIMIT = 500
+
+# Awesome lists are link collections, not upstream code contributions.
+AWESOME_REPO_RE = re.compile(r"(^|/)awesome(?:[-_]|$)", re.IGNORECASE)
 
 
 def parse_args(argv: list[str] | None) -> argparse.Namespace:
@@ -113,6 +117,8 @@ def collect(gh: str, user: str, args: argparse.Namespace) -> dict[str, Any]:
         full = pr["repository"]["nameWithOwner"]
         owner = full.split("/")[0].lower()
         if owner == user.lower() or full.lower() in skip:
+            continue
+        if AWESOME_REPO_RE.search(full):
             continue
         if is_blocked(full, pr.get("title", "")):
             continue
