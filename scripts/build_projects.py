@@ -12,7 +12,7 @@ Two modes:
 
 ``--refresh-only``
     Update stars and push dates in the existing file; repositories that turned
-    private or became forks are removed. This is what CI runs.
+    private, became forks or were deleted are removed. This is what CI runs.
 
 Private repositories, forks and anything matching ``data/blocklist.toml`` are
 never written. The tables below control ordering and grouping.
@@ -156,7 +156,7 @@ EMBEDDED = {
 }
 
 # Homepages on these domains (besides the site's own) count as live sites.
-EXTRA_OWN_DOMAINS = ("contextify.live",)
+EXTRA_OWN_DOMAINS = ("contextify.live", "ftooling.dev")
 
 # Generic tooling that adds nothing as a technology tag.
 IGNORED_TAGS = {
@@ -239,11 +239,28 @@ def guess_category(name: str, topics: list[str], desc: str) -> str:
     return "devtools"
 
 
+class RepoNotFound(ScriptError):
+    """The GitHub API answered that a repository does not exist (deleted or renamed)."""
+
+
+def repo_owner_name(entry: dict[str, Any], default_owner: str) -> tuple[str, str]:
+    """Owner and repository name from an entry's ``repo`` field, falling back to default."""
+    repo = str(entry.get("repo") or "").strip()
+    if "/" in repo:
+        repo_owner, repo_name = repo.split("/", 1)
+        if repo_owner and repo_name and "/" not in repo_name:
+            return repo_owner, repo_name
+    return default_owner, str(entry["name"])
+
+
 def gh_repo(gh: str, owner: str, name: str) -> dict[str, Any] | None:
-    """Repository metadata, or None if it cannot be read (private, renamed, deleted)."""
+    """Repository metadata; raise RepoNotFound on 404, return None on other failures."""
     try:
         meta = gh_json(gh, ["api", f"repos/{owner}/{name}"])
     except ScriptError as exc:
+        text = str(exc).lower()
+        if "http 404" in text or "not found" in text:
+            raise RepoNotFound(f"{owner}/{name}: {exc}") from exc
         log.debug("repos/%s/%s: %s", owner, name, exc)
         return None
     return meta if isinstance(meta, dict) else None
@@ -372,7 +389,15 @@ def build(rows: list[dict[str, Any]], source: str, owner: str, gh: str | None) -
         )
         if name in excluded or is_blocked(*texts):
             continue
-        meta = gh_repo(gh, owner, name) if gh else None
+        repo_owner, repo_name = repo_owner_name(r, owner)
+        if gh:
+            try:
+                meta = gh_repo(gh, repo_owner, repo_name)
+            except RepoNotFound:
+                log.info("skipping %s: repository does not exist", name)
+                continue
+        else:
+            meta = None
         if gh and meta is None:
             log.info("skipping %s: not readable via the API", name)
             continue
@@ -413,8 +438,8 @@ def build(rows: list[dict[str, Any]], source: str, owner: str, gh: str | None) -
         entry: dict[str, Any] = {
             "slug": slugify(name),
             "name": name,
-            "repo": f"{owner}/{name}",
-            "url": f"https://github.com/{owner}/{name}",
+            "repo": f"{repo_owner}/{repo_name}",
+            "url": f"https://github.com/{repo_owner}/{repo_name}",
             "links": links,
             "stars": int(r["stars"] or 0),
             "language": r["language"],
@@ -462,9 +487,15 @@ def refresh(path: Path, owner: str, gh: str | None) -> dict[str, Any] | None:
         log.warning("GitHub CLI not found (install gh or set GH_PATH); keeping existing data")
         return None
     data = load_json(path)
+    projects = data.get("projects", [])
     kept, missing = [], 0
-    for p in data.get("projects", []):
-        meta = gh_repo(gh, owner, p["name"])
+    for p in projects:
+        repo_owner, repo_name = repo_owner_name(p, owner)
+        try:
+            meta = gh_repo(gh, repo_owner, repo_name)
+        except RepoNotFound:
+            log.info("removing %s: %s/%s does not exist", p["name"], repo_owner, repo_name)
+            continue
         if meta is None:
             missing += 1
         elif meta.get("private") or meta.get("fork"):
@@ -474,7 +505,7 @@ def refresh(path: Path, owner: str, gh: str | None) -> dict[str, Any] | None:
             p["stars"] = meta.get("stargazers_count", p.get("stars", 0))
             p["pushed"] = (meta.get("pushed_at") or p.get("pushed", ""))[:10]
         kept.append(p)
-    if kept and missing == len(kept):
+    if projects and missing == len(projects):
         log.warning("GitHub API unreachable; keeping existing data")
         return None
     if missing:

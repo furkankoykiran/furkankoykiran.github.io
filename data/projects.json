@@ -880,38 +880,43 @@
     {
       "slug": "fcode",
       "name": "fcode",
-      "repo": "furkankoykiran/fcode",
-      "url": "https://github.com/furkankoykiran/fcode",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
+      "repo": "ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "links": {
+        "live": "https://ftooling.dev/fcode/"
+      },
+      "stars": 362,
+      "language": "Rust",
       "tags": [
-        "Python"
+        "Rust",
+        "Tauri"
       ],
       "topics": [
         "coding-agent",
-        "autonomous-agents",
-        "agent-harness",
-        "ai-agents",
-        "developer-tools",
-        "software-engineering",
-        "llm",
-        "terminal-ui"
+        "local-first",
+        "rust",
+        "cli",
+        "desktop",
+        "sandbox",
+        "mcp",
+        "acp",
+        "multi-agent",
+        "tui"
       ],
       "category": "devtools",
       "featured": false,
       "featured_rank": 99,
       "early": false,
-      "license": "AGPL-3.0",
-      "created": "2026-10-12",
-      "pushed": "2026-10-12",
+      "license": "AGPL-3.0-or-later",
+      "created": "2026-12-17",
+      "pushed": "2026-12-29",
       "tr": {
-        "summary": "Niyeti alıp belirsizliği netleştiren ve her değişikliği testlerle doğrulayan otonom geliştirme harness'ı tasarımı. Erken aşama.",
-        "description": "Yüksek seviye insan niyetini alıp, belirsizlikleri gidererek ve her değişikliği otomatik test paketleriyle doğrulayarak yazılım değişikliği üreten otonom bir yazılım geliştirme harness'ı. Şu anda esas olarak marka kimliği, yönetişim, CI ve dokümantasyon temelinden oluşan erken aşamalı bir depo."
+        "summary": "Terminal, masaüstü ve editörde çalışan, Rust ile yazılmış açık kaynak ve yerel öncelikli kodlama ajanı. Oturumlar varsayılan olarak kendi makinenizde kalır.",
+        "description": "fcode, Rust ile yazılmış açık kaynak ve yerel öncelikli bir kodlama ajanı. Terminalde, Tauri v2 masaüstü uygulaması olarak veya ACP üzerinden editörde çalışır; oturumlar varsayılan olarak kendi makinenizde saklanır. Komutlar Landlock, Seatbelt veya AppContainer korumalı alanında çalışır, düzenlemeler geri alınabilir; Ollama, LM Studio, llama.cpp ve vLLM ile yerel modeller kullanılabilir. /swarm işi birden çok ajana böler; beceriler, eklentiler ve MCP sunucuları fcode'u genişletir. AGPL-3.0-or-later lisanslıdır."
       },
       "en": {
-        "summary": "Design for an autonomous development harness that clarifies intent and verifies every change with tests. Early stage.",
-        "description": "Early-stage (Phase 0) design for an autonomous software development harness: take high-level intent, resolve ambiguity before editing, and verify every change with automated tests before human review. Currently brand, governance, CI and design documents; no runnable harness yet."
+        "summary": "Open source, local-first coding agent in Rust for the terminal, desktop app and editor. Sessions stay on your machine by default.",
+        "description": "fcode is an open source, local-first coding agent written in Rust. It runs in the terminal, as a Tauri v2 desktop app or from your editor through ACP; sessions are stored on your own machine by default. Commands run in Landlock, Seatbelt or AppContainer sandboxes, edits can be undone, and local models work through Ollama, LM Studio, llama.cpp or vLLM. /swarm splits work across several agents, and skills, plugins and MCP servers extend it. Licensed AGPL-3.0-or-later."
       }
     },
     {
@@ -957,40 +962,41 @@
     {
       "slug": "fsecurity",
       "name": "fsecurity",
-      "repo": "furkankoykiran/fsecurity",
-      "url": "https://github.com/furkankoykiran/fsecurity",
+      "repo": "ftooling/fsecurity",
+      "url": "https://github.com/ftooling/fsecurity",
       "links": {},
-      "stars": 0,
-      "language": "Python",
+      "stars": 8,
+      "language": "Rust",
       "tags": [
-        "Python"
+        "Rust",
+        "SQLite"
       ],
       "topics": [
-        "cybersecurity",
-        "security-tools",
-        "ai-agents",
-        "autonomous-agents",
-        "agent-harness",
-        "security-assessment",
+        "security-audit",
+        "pentesting",
         "bug-bounty",
-        "penetration-testing",
-        "python",
-        "terminal-ui"
+        "scope-guard",
+        "mcp",
+        "fcode",
+        "rust",
+        "sarif",
+        "static-analysis",
+        "devsecops"
       ],
       "category": "devtools",
       "featured": false,
       "featured_rank": 99,
       "early": false,
-      "license": "AGPL-3.0",
-      "created": "2026-10-13",
-      "pushed": "2026-10-13",
+      "license": "AGPL-3.0-or-later",
+      "created": "2026-12-23",
+      "pushed": "2026-12-29",
       "tr": {
-        "summary": "Yetkili güvenlik testleri için yapay zekâ ajanı çalışma alanı; kapsamı insan belirler, harness uygular. Şu an tasarım aşamasında.",
-        "description": "Otonom bir siber güvenlik uzman agent'ı için çalışma alanı ve araç takımı; insan operatör hedefleri, yetkilendirme ve kapsam sınırlarını tanımlar, uzman agent kendi iş akışını belirler, harness ise paket gönderilmeden önce kapsamı zorunlu kılar. Şu anda esas olarak marka kimliği, yönetişim (governance), CI ve dokümantasyon temelinden (assets/, docs/, .claude/) oluşan erken aşamalı bir Python deposu."
+        "summary": "fcode için kapsam sınırlı güvenlik denetimi, yetkili sızma testi ve sorumlu açıklama eklentisi; Rust ile yazıldı.",
+        "description": "fsecurity, Rust ile yazılmış bir fcode dikey paketidir. Scope Guard, aktif trafikten önce scope.toml izin ve ret listelerinde alan adı, CIDR, URL öneki, yöntem ve yolu denetler. Bulguları SQLite defterinde tutar, kanıtları maskeler; Markdown, SARIF 2.1.0 ve HackerOne taslakları üretir. Beyaz kutu denetimleri gizli bilgi, tehlikeli çağrı, IaC ve kilit dosyalarını tarar; pasif ve yetkili testler HTTP ile TLS yüzeyini inceler. On tipli MCP aracı ve /sec-audit, /hack, /bounty modları fsecurity'yi fcode'a bağlar. AGPL-3.0-or-later lisanslıdır."
       },
       "en": {
-        "summary": "An AI agent workspace for authorized security testing where the human sets the scope and the harness enforces it. Currently in the design phase.",
-        "description": "Early-stage (Phase 0) AI-native cybersecurity workspace for authorized security assessment. The human sets objectives and scope, a specialist agent plans the workflow, and the harness is designed to enforce scope before any traffic is sent. Currently brand, governance, CI and design docs."
+        "summary": "Scope-bound security audit, authorized pentesting and responsible disclosure pack for fcode, written in Rust.",
+        "description": "fsecurity is a vertical pack for fcode built in Rust. A Scope Guard checks scope.toml allow and deny lists for domains, CIDRs, URL prefixes, methods and paths before active traffic. It keeps findings in a SQLite ledger with redaction and exports Markdown, SARIF 2.1.0 and HackerOne drafts. White-box audits scan secrets, dangerous sinks, IaC and lockfiles; passive and authorized probes check HTTP and TLS surfaces. Ten typed MCP tools and the /sec-audit, /hack and /bounty modes expose it to fcode. Licensed AGPL-3.0-or-later."
       }
     },
     {
