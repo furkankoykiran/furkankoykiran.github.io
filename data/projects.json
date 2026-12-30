@@ -41,6 +41,48 @@
   ],
   "projects": [
     {
+      "slug": "fcode",
+      "name": "fcode",
+      "repo": "ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode",
+      "links": {
+        "live": "https://ftooling.dev/fcode/"
+      },
+      "stars": 362,
+      "language": "Rust",
+      "tags": [
+        "Rust",
+        "Tauri"
+      ],
+      "topics": [
+        "coding-agent",
+        "local-first",
+        "rust",
+        "cli",
+        "desktop",
+        "sandbox",
+        "mcp",
+        "acp",
+        "multi-agent",
+        "tui"
+      ],
+      "category": "devtools",
+      "featured": true,
+      "featured_rank": 0,
+      "early": false,
+      "license": "AGPL-3.0-or-later",
+      "created": "2026-12-17",
+      "pushed": "2026-12-29",
+      "tr": {
+        "summary": "Terminal, masaüstü ve editörde çalışan, Rust ile yazılmış açık kaynak ve yerel öncelikli kodlama ajanı. Oturumlar varsayılan olarak kendi makinenizde kalır.",
+        "description": "fcode, Rust ile yazılmış açık kaynak ve yerel öncelikli bir kodlama ajanı. Terminalde, Tauri v2 masaüstü uygulaması olarak veya ACP üzerinden editörde çalışır; oturumlar varsayılan olarak kendi makinenizde saklanır. Komutlar Landlock, Seatbelt veya AppContainer korumalı alanında çalışır, düzenlemeler geri alınabilir; Ollama, LM Studio, llama.cpp ve vLLM ile yerel modeller kullanılabilir. /swarm işi birden çok ajana böler; beceriler, eklentiler ve MCP sunucuları fcode'u genişletir. AGPL-3.0-or-later lisanslıdır."
+      },
+      "en": {
+        "summary": "Open source, local-first coding agent in Rust for the terminal, desktop app and editor. Sessions stay on your machine by default.",
+        "description": "fcode is an open source, local-first coding agent written in Rust. It runs in the terminal, as a Tauri v2 desktop app or from your editor through ACP; sessions are stored on your own machine by default. Commands run in Landlock, Seatbelt or AppContainer sandboxes, edits can be undone, and local models work through Ollama, LM Studio, llama.cpp or vLLM. /swarm splits work across several agents, and skills, plugins and MCP servers extend it. Licensed AGPL-3.0-or-later."
+      }
+    },
+    {
       "slug": "claude",
       "name": ".claude",
       "repo": "furkankoykiran/.claude",
@@ -66,7 +108,7 @@
       ],
       "category": "devtools",
       "featured": true,
-      "featured_rank": 0,
+      "featured_rank": 1,
       "early": false,
       "license": "",
       "created": "2026-04-26",
@@ -109,7 +151,7 @@
       ],
       "category": "mcp",
       "featured": true,
-      "featured_rank": 1,
+      "featured_rank": 2,
       "early": false,
       "license": "MIT",
       "created": "2026-04-04",
@@ -155,7 +197,7 @@
       ],
       "category": "trading",
       "featured": true,
-      "featured_rank": 2,
+      "featured_rank": 3,
       "early": false,
       "license": "MIT",
       "created": "2026-04-07",
@@ -201,7 +243,7 @@
       ],
       "category": "mcp",
       "featured": true,
-      "featured_rank": 3,
+      "featured_rank": 4,
       "early": false,
       "license": "MIT",
       "created": "2026-02-05",
@@ -246,7 +288,7 @@
       ],
       "category": "mcp",
       "featured": true,
-      "featured_rank": 4,
+      "featured_rank": 5,
       "early": false,
       "license": "MIT",
       "created": "2026-02-06",
@@ -287,7 +329,7 @@
       ],
       "category": "trading",
       "featured": true,
-      "featured_rank": 5,
+      "featured_rank": 6,
       "early": false,
       "license": "MIT",
       "created": "2026-02-24",
@@ -336,7 +378,7 @@
       ],
       "category": "devtools",
       "featured": true,
-      "featured_rank": 6,
+      "featured_rank": 7,
       "early": false,
       "license": "MIT",
       "created": "2026-03-17",
@@ -382,7 +424,7 @@
       ],
       "category": "web",
       "featured": true,
-      "featured_rank": 7,
+      "featured_rank": 8,
       "early": false,
       "license": "MIT",
       "created": "2026-03-29",
@@ -430,7 +472,7 @@
       ],
       "category": "data",
       "featured": true,
-      "featured_rank": 8,
+      "featured_rank": 9,
       "early": false,
       "license": "MIT",
       "created": "2026-03-07",
@@ -442,6 +484,46 @@
       "en": {
         "summary": "A MobileNetV2 transfer-learning model that tells AI-generated faces from real ones, with a FastAPI service and weights on Kaggle.",
         "description": "Detects AI-generated faces (GAN, diffusion) with a MobileNetV2 transfer-learning classifier in PyTorch, about 95% accuracy on the 140k real-vs-fake faces dataset. Includes a FastAPI REST API, drag-and-drop web UI and a Colab/Kaggle training script; the model is published on Kaggle."
+      }
+    },
+    {
+      "slug": "fsecurity",
+      "name": "fsecurity",
+      "repo": "ftooling/fsecurity",
+      "url": "https://github.com/ftooling/fsecurity",
+      "links": {},
+      "stars": 8,
+      "language": "Rust",
+      "tags": [
+        "Rust",
+        "SQLite"
+      ],
+      "topics": [
+        "security-audit",
+        "pentesting",
+        "bug-bounty",
+        "scope-guard",
+        "mcp",
+        "fcode",
+        "rust",
+        "sarif",
+        "static-analysis",
+        "devsecops"
+      ],
+      "category": "devtools",
+      "featured": false,
+      "featured_rank": 99,
+      "early": false,
+      "license": "AGPL-3.0-or-later",
+      "created": "2026-12-23",
+      "pushed": "2026-12-29",
+      "tr": {
+        "summary": "fcode için kapsam sınırlı güvenlik denetimi, yetkili sızma testi ve sorumlu açıklama eklentisi; Rust ile yazıldı.",
+        "description": "fsecurity, Rust ile yazılmış bir fcode dikey paketidir. Scope Guard, aktif trafikten önce scope.toml izin ve ret listelerinde alan adı, CIDR, URL öneki, yöntem ve yolu denetler. Bulguları SQLite defterinde tutar, kanıtları maskeler; Markdown, SARIF 2.1.0 ve HackerOne taslakları üretir. Beyaz kutu denetimleri gizli bilgi, tehlikeli çağrı, IaC ve kilit dosyalarını tarar; pasif ve yetkili testler HTTP ile TLS yüzeyini inceler. On tipli MCP aracı ve /sec-audit, /hack, /bounty modları fsecurity'yi fcode'a bağlar. AGPL-3.0-or-later lisanslıdır."
+      },
+      "en": {
+        "summary": "Scope-bound security audit, authorized pentesting and responsible disclosure pack for fcode, written in Rust.",
+        "description": "fsecurity is a vertical pack for fcode built in Rust. A Scope Guard checks scope.toml allow and deny lists for domains, CIDRs, URL prefixes, methods and paths before active traffic. It keeps findings in a SQLite ledger with redaction and exports Markdown, SARIF 2.1.0 and HackerOne drafts. White-box audits scan secrets, dangerous sinks, IaC and lockfiles; passive and authorized probes check HTTP and TLS surfaces. Ten typed MCP tools and the /sec-audit, /hack and /bounty modes expose it to fcode. Licensed AGPL-3.0-or-later."
       }
     },
     {
@@ -624,6 +706,69 @@
       "en": {
         "summary": "An MCP server that exposes Upwork's GraphQL API as tools: job search, proposals and contract tracking.",
         "description": "MCP server for Upwork's GraphQL API. Lets Claude and other MCP clients search jobs, manage proposals and saved jobs, track profile, contracts and time reports over OAuth 2.0 with built-in rate limiting. TypeScript, published on npm as @furkankoykiran/upwork-mcp."
+      }
+    },
+    {
+      "slug": "leadwalk",
+      "name": "Leadwalk",
+      "repo": "furkankoykiran/Leadwalk",
+      "url": "https://github.com/furkankoykiran/Leadwalk",
+      "links": {},
+      "stars": 2,
+      "language": "TypeScript",
+      "tags": [
+        "TypeScript",
+        "ESLint",
+        "Nuxt",
+        "SQLite",
+        "Tailwind CSS",
+        "Vitest",
+        "Vue"
+      ],
+      "topics": [
+        "crm",
+        "field-sales",
+        "gemini",
+        "generative-ai",
+        "google-maps",
+        "google-places-api",
+        "i18n",
+        "lead-generation",
+        "local-first",
+        "nuxt",
+        "playwright",
+        "prospecting",
+        "sales",
+        "small-business",
+        "sqlite",
+        "tailwindcss",
+        "typescript",
+        "vitest",
+        "vue",
+        "walk-in-sales"
+      ],
+      "category": "web",
+      "featured": false,
+      "featured_rank": 99,
+      "early": false,
+      "license": "Apache-2.0",
+      "created": "2026-08-11",
+      "pushed": "2026-11-13",
+      "tr": {
+        "summary": "Açık kaynak saha satış çalışma alanı: haritadan yerel işletmeleri bulun, hangisinin size daha çok ihtiyacı olduğunu sıralayın ve kapıyı çalmadan önce kişisel bir satış konuşması hazırlayın.",
+        "description": "Yerel öncelikli, açık kaynak saha satış çalışma alanı. Google Maps üzerinden seçilen bölgedeki yerel işletmeleri bulur, her birini ihtiyaç ve potansiyele göre sıralar; Gemini ile işletmeye özel ürün fikirleri ve satış konuşması üretir. Nuxt 4, Vue, TypeScript ve yerel SQLite ile yazılmıştır; Türkçe ve İngilizce arayüzü vardır."
+      },
+      "en": {
+        "summary": "An open-source field-sales workspace: find local businesses on the map, rank who needs you most, and walk in with a tailored pitch.",
+        "description": "Local-first, open-source field-sales workspace. It finds local businesses on Google Maps, ranks them by need and potential, and drafts product ideas and a walk-in sales pitch for each with Gemini. Built with Nuxt 4, Vue, TypeScript and a local SQLite database, with an English and Turkish interface."
+      },
+      "aliases": {
+        "tr": [
+          "/projeler/prospectforge/"
+        ],
+        "en": [
+          "/projects/prospectforge/"
+        ]
       }
     },
     {
@@ -878,43 +1023,6 @@
       }
     },
     {
-      "slug": "fcode",
-      "name": "fcode",
-      "repo": "furkankoykiran/fcode",
-      "url": "https://github.com/furkankoykiran/fcode",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
-      "tags": [
-        "Python"
-      ],
-      "topics": [
-        "coding-agent",
-        "autonomous-agents",
-        "agent-harness",
-        "ai-agents",
-        "developer-tools",
-        "software-engineering",
-        "llm",
-        "terminal-ui"
-      ],
-      "category": "devtools",
-      "featured": false,
-      "featured_rank": 99,
-      "early": false,
-      "license": "AGPL-3.0",
-      "created": "2026-10-12",
-      "pushed": "2026-10-12",
-      "tr": {
-        "summary": "Niyeti alıp belirsizliği netleştiren ve her değişikliği testlerle doğrulayan otonom geliştirme harness'ı tasarımı. Erken aşama.",
-        "description": "Yüksek seviye insan niyetini alıp, belirsizlikleri gidererek ve her değişikliği otomatik test paketleriyle doğrulayarak yazılım değişikliği üreten otonom bir yazılım geliştirme harness'ı. Şu anda esas olarak marka kimliği, yönetişim, CI ve dokümantasyon temelinden oluşan erken aşamalı bir depo."
-      },
-      "en": {
-        "summary": "Design for an autonomous development harness that clarifies intent and verifies every change with tests. Early stage.",
-        "description": "Early-stage (Phase 0) design for an autonomous software development harness: take high-level intent, resolve ambiguity before editing, and verify every change with automated tests before human review. Currently brand, governance, CI and design documents; no runnable harness yet."
-      }
-    },
-    {
       "slug": "claude-codex-gateway",
       "name": "claude-codex-gateway",
       "repo": "furkankoykiran/claude-codex-gateway",
@@ -955,45 +1063,6 @@
       }
     },
     {
-      "slug": "fsecurity",
-      "name": "fsecurity",
-      "repo": "furkankoykiran/fsecurity",
-      "url": "https://github.com/furkankoykiran/fsecurity",
-      "links": {},
-      "stars": 0,
-      "language": "Python",
-      "tags": [
-        "Python"
-      ],
-      "topics": [
-        "cybersecurity",
-        "security-tools",
-        "ai-agents",
-        "autonomous-agents",
-        "agent-harness",
-        "security-assessment",
-        "bug-bounty",
-        "penetration-testing",
-        "python",
-        "terminal-ui"
-      ],
-      "category": "devtools",
-      "featured": false,
-      "featured_rank": 99,
-      "early": false,
-      "license": "AGPL-3.0",
-      "created": "2026-10-13",
-      "pushed": "2026-10-13",
-      "tr": {
-        "summary": "Yetkili güvenlik testleri için yapay zekâ ajanı çalışma alanı; kapsamı insan belirler, harness uygular. Şu an tasarım aşamasında.",
-        "description": "Otonom bir siber güvenlik uzman agent'ı için çalışma alanı ve araç takımı; insan operatör hedefleri, yetkilendirme ve kapsam sınırlarını tanımlar, uzman agent kendi iş akışını belirler, harness ise paket gönderilmeden önce kapsamı zorunlu kılar. Şu anda esas olarak marka kimliği, yönetişim (governance), CI ve dokümantasyon temelinden (assets/, docs/, .claude/) oluşan erken aşamalı bir Python deposu."
-      },
-      "en": {
-        "summary": "An AI agent workspace for authorized security testing where the human sets the scope and the harness enforces it. Currently in the design phase.",
-        "description": "Early-stage (Phase 0) AI-native cybersecurity workspace for authorized security assessment. The human sets objectives and scope, a specialist agent plans the workflow, and the harness is designed to enforce scope before any traffic is sent. Currently brand, governance, CI and design docs."
-      }
-    },
-    {
       "slug": "xrlabllm",
       "name": "XRLabLLM",
       "repo": "furkankoykiran/XRLabLLM",
@@ -1031,69 +1100,6 @@
       "en": {
         "summary": "A single-page Turkish presentation on using and integrating large language models.",
         "description": "Single-page Turkish slide deck on using and integrating large language models and related AI tools, built with HTML and Tailwind CSS and hosted on GitHub Pages."
-      }
-    },
-    {
-      "slug": "leadwalk",
-      "name": "Leadwalk",
-      "repo": "furkankoykiran/Leadwalk",
-      "url": "https://github.com/furkankoykiran/Leadwalk",
-      "links": {},
-      "stars": 2,
-      "language": "TypeScript",
-      "tags": [
-        "TypeScript",
-        "ESLint",
-        "Nuxt",
-        "SQLite",
-        "Tailwind CSS",
-        "Vitest",
-        "Vue"
-      ],
-      "topics": [
-        "crm",
-        "field-sales",
-        "gemini",
-        "generative-ai",
-        "google-maps",
-        "google-places-api",
-        "i18n",
-        "lead-generation",
-        "local-first",
-        "nuxt",
-        "playwright",
-        "prospecting",
-        "sales",
-        "small-business",
-        "sqlite",
-        "tailwindcss",
-        "typescript",
-        "vitest",
-        "vue",
-        "walk-in-sales"
-      ],
-      "category": "web",
-      "featured": false,
-      "featured_rank": 99,
-      "early": false,
-      "license": "Apache-2.0",
-      "created": "2026-08-11",
-      "pushed": "2026-11-13",
-      "tr": {
-        "summary": "Açık kaynak saha satış çalışma alanı: haritadan yerel işletmeleri bulun, hangisinin size daha çok ihtiyacı olduğunu sıralayın ve kapıyı çalmadan önce kişisel bir satış konuşması hazırlayın.",
-        "description": "Yerel öncelikli, açık kaynak saha satış çalışma alanı. Google Maps üzerinden seçilen bölgedeki yerel işletmeleri bulur, her birini ihtiyaç ve potansiyele göre sıralar; Gemini ile işletmeye özel ürün fikirleri ve satış konuşması üretir. Nuxt 4, Vue, TypeScript ve yerel SQLite ile yazılmıştır; Türkçe ve İngilizce arayüzü vardır."
-      },
-      "en": {
-        "summary": "An open-source field-sales workspace: find local businesses on the map, rank who needs you most, and walk in with a tailored pitch.",
-        "description": "Local-first, open-source field-sales workspace. It finds local businesses on Google Maps, ranks them by need and potential, and drafts product ideas and a walk-in sales pitch for each with Gemini. Built with Nuxt 4, Vue, TypeScript and a local SQLite database, with an English and Turkish interface."
-      },
-      "aliases": {
-        "tr": [
-          "/projeler/prospectforge/"
-        ],
-        "en": [
-          "/projects/prospectforge/"
-        ]
       }
     },
     {
