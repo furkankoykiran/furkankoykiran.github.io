@@ -81,6 +81,7 @@ CATEGORY_IDS = {c["id"] for c in CATEGORIES}
 # Display order of featured projects. Which projects are featured comes from
 # the audit; with the inventory fallback this list decides it.
 FEATURED = [
+    "fcode",
     ".claude",
     "freqtrade-mcp",
     "Quorum",
