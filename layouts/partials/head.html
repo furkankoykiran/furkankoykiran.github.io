@@ -11,7 +11,7 @@
   {{- $title = .Params.seoTitle | default (printf "%s · %s" .Title site.Title) -}}
 {{- end -}}
 {{- $shortTitle := .Params.seoTitle | default .Title | default site.Title -}}
-{{- $desc := .Description | default .Params.description | default .Summary | default site.Params.description | plainify | htmlUnescape | strings.TrimSpace | truncate 200 -}}
+{{- $desc := .Description | default .Summary | default site.Params.description | plainify | htmlUnescape | strings.TrimSpace | truncate 200 -}}
 {{- $og := partial "fk/og-image.html" . -}}
 <head>
   <meta charset="utf-8">
@@ -59,7 +59,7 @@
   {{- end }}
 
   <meta property="og:site_name" content="{{ site.Title }}">
-  <meta property="og:type" content="{{ cond (eq .Params.layout "about") "profile" "website" }}">
+  <meta property="og:type" content="{{ cond (eq .Layout "about") "profile" "website" }}">
   <meta property="og:title" content="{{ $shortTitle }}">
   <meta property="og:description" content="{{ $desc }}">
   <meta property="og:url" content="{{ .Permalink }}">
@@ -74,7 +74,7 @@
   <meta name="twitter:image" content="{{ .Permalink }}">
   <meta name="twitter:image:alt" content="{{ $shortTitle }}">
   {{- end }}
-  {{- if eq .Params.layout "about" }}
+  {{- if eq .Layout "about" }}
   <meta property="profile:first_name" content="{{ site.Params.author.givenName }}">
   <meta property="profile:last_name" content="{{ site.Params.author.familyName }}">
   <meta property="profile:username" content="{{ site.Params.author.githubUser }}">

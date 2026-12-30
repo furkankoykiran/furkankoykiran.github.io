@@ -1,14 +1,14 @@
 # furkankoykiran.com.tr
 
 [![Deploy](https://github.com/furkankoykiran/furkankoykiran.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/furkankoykiran/furkankoykiran.github.io/actions/workflows/deploy.yml)
-[![Hugo](https://img.shields.io/badge/Hugo-0.167.0_extended-ff4088?logo=hugo&logoColor=white)](https://gohugo.io/)
+[![Hugo](https://img.shields.io/badge/Hugo-0.172.3_extended-ff4088?logo=hugo&logoColor=white)](https://gohugo.io/)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 
 Source of **[furkankoykiran.com.tr](https://furkankoykiran.com.tr/)**, the personal site of Furkan Köykıran: projects, open-source contributions, an about page and contact details. Turkish at the root, English under [`/en/`](https://furkankoykiran.com.tr/en/). The blog is a separate site at [blog.furkankoykiran.com.tr](https://blog.furkankoykiran.com.tr/).
 
 ## Stack
 
-- [Hugo](https://gohugo.io/) extended 0.167.0, with the site's own templates and CSS. The [Blowfish](https://blowfish.page/) theme (Git submodule) provides the icon set and Markdown render hooks.
+- [Hugo](https://gohugo.io/) extended 0.172.3, with the site's own templates and CSS. The [Blowfish](https://blowfish.page/) theme (Git submodule) provides the icon set and Markdown render hooks.
 - A few kilobytes of vanilla JavaScript for progressive enhancements; every page works without it.
 - Python 3.11+ scripts that keep the project and contribution data current.
 - GitHub Actions and GitHub Pages for builds and hosting.
@@ -22,7 +22,7 @@ hugo server                 # http://localhost:1313/
 hugo --minify --gc          # production build into public/
 ```
 
-Use Hugo **extended 0.167.0** (the version CI uses). If you cloned without `--recurse-submodules`, run `git submodule update --init --recursive` first.
+Use Hugo **extended 0.172.3** (the version CI uses). If you cloned without `--recurse-submodules`, run `git submodule update --init --recursive` first.
 
 Cloudflare cache, security-header and legacy-URL policies live in
 [`infra/cloudflare/`](infra/cloudflare/), as dashboard steps, Terraform and

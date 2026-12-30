@@ -59,22 +59,22 @@
 
 {{- /* The page itself */ -}}
 {{- $pageType := "WebPage" -}}
-{{- if eq .Params.layout "about" }}{{ $pageType = "ProfilePage" }}{{ end -}}
+{{- if eq .Layout "about" }}{{ $pageType = "ProfilePage" }}{{ end -}}
 {{- if and .IsSection (eq .Section "projeler") }}{{ $pageType = "CollectionPage" }}{{ end -}}
-{{- if eq .Params.layout "contributions" }}{{ $pageType = "CollectionPage" }}{{ end -}}
+{{- if eq .Layout "contributions" }}{{ $pageType = "CollectionPage" }}{{ end -}}
 {{- $webpage := dict
   "@type" $pageType
   "@id" (printf "%s#webpage" .Permalink)
   "url" .Permalink
   "name" (.Params.seoTitle | default .Title | default site.Title)
-  "description" (.Description | default .Params.description | default site.Params.description)
+  "description" (.Description | default site.Params.description)
   "inLanguage" $lang
   "isPartOf" (dict "@id" $siteID)
 -}}
 {{- if not .Lastmod.IsZero -}}
   {{- $webpage = merge $webpage (dict "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")) -}}
 {{- end -}}
-{{- if or .IsHome (eq .Params.layout "about") -}}
+{{- if or .IsHome (eq .Layout "about") -}}
   {{- $webpage = merge $webpage (dict "mainEntity" (dict "@id" $personID) "about" (dict "@id" $personID)) -}}
 {{- end -}}
 {{- with partial "fk/og-image.html" . -}}

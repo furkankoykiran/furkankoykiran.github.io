@@ -22,7 +22,7 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ .Permalink }}"/>
     {{- end }}
     {{- end }}
-    {{- if or .IsHome (eq .Params.layout "about") }}
+    {{- if or .IsHome (eq .Layout "about") }}
     <image:image>
       <image:loc>{{ $photo.Permalink }}</image:loc>
     </image:image>

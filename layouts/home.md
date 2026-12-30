@@ -24,7 +24,7 @@ author: {{ site.Params.author.name }}
 ## {{ i18n "fk.featured_title" }}
 {{ range sort (where hugo.Data.projects.projects "featured" true) "featured_rank" }}
 {{- with site.GetPage (printf "/projeler/%s" .slug) }}
-- [{{ .Title }}]({{ .Permalink }}): {{ .Params.description }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 {{- end }}
 {{- end }}
 
